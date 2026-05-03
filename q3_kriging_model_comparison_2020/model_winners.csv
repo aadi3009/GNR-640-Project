@@ -1,0 +1,6 @@
+variable,best_by_rmse,best_rmse,best_by_correlation,best_correlation,best_by_mae,best_mae
+air_temperature,ok_spherical,4.075847488319142,ok_spherical,0.9435634809277837,ok_spherical,2.9410962282401742
+precipitation,ok_spherical,5.586257041365889,idw,0.4627627500067512,idw,2.1261287848069528
+relative_humidity,ok_exponential,11.276569994022204,ok_exponential,0.8178771663330444,ok_exponential,8.585439194160148
+soil_moisture,idw,0.11714711929073328,ok_spherical,0.608059659159125,idw,0.09212790324293832
+soil_temperature,idw,5.03553425510553,ok_exponential,0.9239647772016569,ok_spherical,3.6948973800370886
